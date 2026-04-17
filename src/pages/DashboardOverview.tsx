@@ -17,6 +17,7 @@ import {
   IconAlertCircle, IconTool, IconRefresh, IconCheck,
   IconPlus, IconPencil, IconTrash, IconReceipt, IconClock,
   IconFileInvoice, IconCurrencyEuro, IconAlertTriangle, IconUsers,
+  IconChevronRight, IconFileText,
 } from '@tabler/icons-react';
 
 const APPGROUP_ID = '69e20c9514878412843d9562';
@@ -107,6 +108,30 @@ export default function DashboardOverview() {
 
   return (
     <div className="space-y-6">
+      {/* Workflow-Schnellzugriff */}
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        <a href="#/intents/angebot-erstellen" className="flex items-center gap-4 bg-card border border-border border-l-4 border-l-primary rounded-xl p-4 shadow-sm hover:shadow-md transition-shadow no-underline">
+          <div className="flex-shrink-0 p-2 bg-primary/10 rounded-lg">
+            <IconFileText size={22} className="text-primary" />
+          </div>
+          <div className="flex-1 min-w-0">
+            <p className="font-semibold text-foreground truncate">Angebot erstellen</p>
+            <p className="text-sm text-muted-foreground truncate">Kunde wählen, Leistungen hinzufügen und Angebot speichern</p>
+          </div>
+          <IconChevronRight size={18} className="flex-shrink-0 text-muted-foreground" />
+        </a>
+        <a href="#/intents/rechnung-erstellen" className="flex items-center gap-4 bg-card border border-border border-l-4 border-l-primary rounded-xl p-4 shadow-sm hover:shadow-md transition-shadow no-underline">
+          <div className="flex-shrink-0 p-2 bg-primary/10 rounded-lg">
+            <IconReceipt size={22} className="text-primary" />
+          </div>
+          <div className="flex-1 min-w-0">
+            <p className="font-semibold text-foreground truncate">Rechnung erstellen</p>
+            <p className="text-sm text-muted-foreground truncate">Angebot und Zeiterfassung verknüpfen und Rechnung ausstellen</p>
+          </div>
+          <IconChevronRight size={18} className="flex-shrink-0 text-muted-foreground" />
+        </a>
+      </div>
+
       {/* Header */}
       <div className="flex items-center justify-between flex-wrap gap-3">
         <div>
