@@ -1,0 +1,12 @@
+- Kunden (kunden): vorname[string/text], nachname[string/text], firma[string/text], strasse[string/text], hausnummer[string/text], plz[string/text], ort[string/text], email[string/email], telefon[string/tel], notizen[string/textarea]
+- Leistungen (leistungen): bezeichnung[string/text], beschreibung[string/textarea], einheit[lookup/select], preis[number], steuersatz[lookup/select]
+- Zeiterfassung (zeiterfassung): datum[date/date], mitarbeiter_vorname[string/text], mitarbeiter_nachname[string/text], leistung_ref[applookup/select], taetigkeit[string/textarea], startzeit[date/datetimeminute], endzeit[date/datetimeminute], stunden[number], stundensatz[number], intern_notiz[string/textarea]
+  → leistung_ref links to app_id 69e20c768488003bc52335da
+- Angebote (angebote): angebotsnummer[string/text], angebotsdatum[date/date], gueltig_bis[date/date], kunde_ref[applookup/select], betreff[string/text], einleitung[string/textarea], leistungen_ref[applookup/select], pos_beschreibung[string/textarea], menge[number], einzelpreis[number], gesamtpreis_pos[number], nettobetrag[number], mwst_betrag[number], bruttobetrag[number], angebot_status[lookup/select], angebot_notizen[string/textarea], angebot_datei[file]
+  → kunde_ref links to app_id 69e20c716b9a795dd40978cb
+  → leistungen_ref links to app_id 69e20c768488003bc52335da
+- Rechnungen (rechnungen): rechnungsnummer[string/text], rechnungsdatum[date/date], faelligkeitsdatum[date/date], angebot_ref[applookup/select], kunde_ref[applookup/select], betreff_rechnung[string/text], einleitung_rechnung[string/textarea], leistung_rech_ref[applookup/select], zeiterfassung_ref[applookup/select], pos_beschreibung_rech[string/textarea], menge_rech[number], einzelpreis_rech[number], gesamtpreis_pos_rech[number], nettobetrag_rech[number], mwst_betrag_rech[number], bruttobetrag_rech[number], zahlungsstatus[lookup/select], zahlungseingang[date/date], zahlungsbetrag[number], bankverbindung[string/text], notizen_rechnung[string/textarea], rechnung_datei[file]
+  → angebot_ref links to app_id 69e20c785a9260035df29827
+  → kunde_ref links to app_id 69e20c716b9a795dd40978cb
+  → leistung_rech_ref links to app_id 69e20c768488003bc52335da
+  → zeiterfassung_ref links to app_id 69e20c771d16d22d48769a0c
